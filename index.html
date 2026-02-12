@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FOSFIT 力量方塊可調重啞鈴 — 即時庫存檢視</title>
+    <meta name="description" content="FOSFIT 力量方塊可調重啞鈴即時庫存動態檢視，支援出貨扣除與歷史紀錄查詢。" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Loading Overlay -->
+    <div class="loader" id="loader">
+        <div class="loader__spinner"></div>
+        <p class="loader__text">載入庫存資料中…</p>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <p class="header__brand">FOSFIT</p>
+        <h1 class="header__title">力量方塊可調重啞鈴</h1>
+        <p class="header__subtitle">即時庫存動態檢視</p>
+    </header>
+
+    <!-- Main -->
+    <main class="container">
+        <section class="cards">
+
+            <!-- 純潔白 -->
+            <article class="card" id="card-white">
+                <div class="card__img-wrap">
+                    <img class="card__img" src="規格圖_純潔白.jpg" alt="FOSFIT 力量方塊可調重啞鈴 - 純潔白" />
+                    <span class="card__badge">純潔白</span>
+                </div>
+                <div class="card__body">
+                    <h2 class="card__name">純潔白</h2>
+                    <p class="card__product">力量方塊可調重啞鈴</p>
+
+                    <div class="stock">
+                        <span class="stock__label">目前庫存</span>
+                        <span class="stock__number" id="stock-white">9</span>
+                        <span class="stock__unit">組</span>
+                    </div>
+
+                    <form class="ship-form" onsubmit="return false;">
+                        <input class="ship-form__input" id="input-white" type="number" min="1" placeholder="輸入今日出貨數量" />
+                        <button class="ship-form__btn" id="btn-white" type="button">送出</button>
+                    </form>
+
+                    <div class="history">
+                        <p class="history__title">出貨紀錄</p>
+                        <ul class="history__list" id="history-white">
+                            <li class="history__empty">尚無出貨紀錄</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 內斂灰 -->
+            <article class="card" id="card-gray">
+                <div class="card__img-wrap">
+                    <img class="card__img" src="規格圖_內斂灰.jpg" alt="FOSFIT 力量方塊可調重啞鈴 - 內斂灰" />
+                    <span class="card__badge">內斂灰</span>
+                </div>
+                <div class="card__body">
+                    <h2 class="card__name">內斂灰</h2>
+                    <p class="card__product">力量方塊可調重啞鈴</p>
+
+                    <div class="stock">
+                        <span class="stock__label">目前庫存</span>
+                        <span class="stock__number" id="stock-gray">18</span>
+                        <span class="stock__unit">組</span>
+                    </div>
+
+                    <form class="ship-form" onsubmit="return false;">
+                        <input class="ship-form__input" id="input-gray" type="number" min="1" placeholder="輸入今日出貨數量" />
+                        <button class="ship-form__btn" id="btn-gray" type="button">送出</button>
+                    </form>
+
+                    <div class="history">
+                        <p class="history__title">出貨紀錄</p>
+                        <ul class="history__list" id="history-gray">
+                            <li class="history__empty">尚無出貨紀錄</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- Reset -->
+        <div class="reset-wrap">
+            <button class="reset-btn" id="btn-reset">🔄 重置庫存</button>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        © 2026 FOSFIT. All rights reserved.
+    </footer>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
